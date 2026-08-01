@@ -2,8 +2,6 @@
 
 A responsive, accessible portfolio landing page that presents the strongest repositories as a coherent engineering story rather than a list of technologies.
 
-![Portfolio preview](portfolio-preview.png)
-
 ## Features
 
 - Recruiter-focused introduction and skills summary.
